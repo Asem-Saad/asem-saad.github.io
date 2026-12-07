@@ -284,6 +284,51 @@ section{padding:120px 0 40px}
 a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
 footer{padding:40px 0 50px;text-align:center;color:var(--dim);font-size:13px;font-family:'IBM Plex Mono'}
 
+
+/* ---------- platform depth ---------- */
+.plat-bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:40px}
+.pbtn{display:flex;align-items:center;gap:10px;padding:11px 16px;border-radius:12px;border:1px solid var(--line);background:rgba(10,14,30,.6);color:var(--muted);font:500 15px 'IBM Plex Sans',sans-serif;cursor:pointer;transition:.2s}
+.pbtn:hover{color:var(--text);border-color:rgba(0,240,255,.35)}
+.pbtn.on{color:var(--bg);background:var(--grad);border-color:transparent;box-shadow:0 8px 28px -10px rgba(168,85,247,.8)}
+.pbtn small{font-family:'IBM Plex Mono';font-size:11px;opacity:.75}
+.plat{margin-top:18px;padding:30px;display:grid;grid-template-columns:.8fr 2.2fr;gap:30px}
+.plat-side h3{font-size:26px;margin:10px 0 10px}
+.plat-side .since{font-family:'IBM Plex Mono';font-size:12px;color:var(--pink);letter-spacing:.12em}
+.plat-side p{color:var(--muted);font-size:15px}
+.stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.stack span{font-family:'IBM Plex Mono';font-size:11.5px;padding:5px 10px;border-radius:7px;background:rgba(0,240,255,.07);border:1px solid rgba(0,240,255,.2);color:#bfefff}
+.proof{margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+.proof h5{font-family:'IBM Plex Mono';font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);margin-bottom:10px}
+.proof ul{list-style:none;display:grid;gap:8px}
+.proof li{font-size:13.5px;color:#c7d2f5;padding-left:20px;position:relative}
+.proof li::before{content:"✓";position:absolute;left:0;color:var(--lime);font-size:12px}
+.plat .caps{align-content:start}
+.plat .cap ul{font-size:14px}
+.plat .cap li{margin:7px 0}
+
+/* ---------- certifications ---------- */
+.cert-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-top:44px}
+.cert-count{font-family:'IBM Plex Mono';font-size:13px;color:var(--muted)}
+.cert-count b{font-family:'Unbounded';font-size:28px;color:var(--text);margin-right:6px}
+.filters{display:flex;gap:6px;flex-wrap:wrap}
+.fbtn{font:500 13px 'IBM Plex Sans',sans-serif;color:var(--muted);padding:7px 12px;border-radius:99px;border:1px solid var(--line);background:transparent;cursor:pointer;transition:.2s}
+.fbtn:hover{color:var(--text)}
+.fbtn.on{color:var(--cyan);border-color:var(--cyan);background:rgba(0,240,255,.08)}
+.certs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+.cert{padding:20px;display:flex;gap:14px;align-items:flex-start;transition:transform .25s,border-color .25s}
+.cert:hover{transform:translateY(-3px);border-color:rgba(0,240,255,.35)}
+.cert .logo-b{flex-shrink:0;width:44px;height:44px;border-radius:11px;display:grid;place-items:center;font:700 11px 'IBM Plex Mono',monospace;letter-spacing:.04em;border:1px solid var(--line)}
+.cert h4{font:600 14.5px/1.35 'IBM Plex Sans',sans-serif;letter-spacing:0;color:var(--text)}
+.cert .meta{font-size:12.5px;color:var(--muted);margin-top:4px}
+.cert .cid{font-family:'IBM Plex Mono';font-size:11px;color:var(--dim);margin-top:4px;word-break:break-all}
+.cert .exp{font-size:10.5px;font-family:'IBM Plex Mono';color:#ffcb6b;border:1px solid rgba(255,203,107,.3);border-radius:5px;padding:1px 6px;margin-left:6px}
+.cert[hidden]{display:none!important}
+.cert.verify{border-style:dashed;border-color:rgba(0,240,255,.35);background:linear-gradient(135deg,rgba(0,240,255,.06),rgba(168,85,247,.06)),var(--panel)}
+.cert.verify h4{color:var(--cyan)}
+.cred-grid.two{grid-template-columns:1fr 1fr;margin-top:18px}
+@media (max-width:980px){.plat{grid-template-columns:1fr}.certs{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.certs,.cred-grid.two{grid-template-columns:1fr}.plat{padding:22px 18px}.pbtn{font-size:14px;padding:9px 12px}}
+
 /* ---------- responsive ---------- */
 @media (max-width:980px){
   .hero-grid,.about-grid,.bf-grid{grid-template-columns:1fr}
@@ -341,7 +386,7 @@ footer{padding:40px 0 50px;text-align:center;color:var(--dim);font-size:13px;fon
     ASEM SAAD
   </a>
   <div class="nav-links" id="navlinks">
-    <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#bigfix">BigFix</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a>
+    <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#platforms">Platforms</a><a href="#bigfix">BigFix</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a>
   </div>
   <a href="Asem_Saad_CV.pdf" class="btn btn-primary nav-cv" download>
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 21h16"/></svg>Download CV</a>
@@ -365,7 +410,7 @@ footer{padding:40px 0 50px;text-align:center;color:var(--dim);font-size:13px;fon
       <div class="stats">
         <div class="stat reveal"><b data-count="13" data-suffix="+">0</b><span>Years in enterprise IT</span></div>
         <div class="stat reveal"><b data-count="11" data-suffix="+">0</b><span>Years at IBM</span></div>
-        <div class="stat reveal"><b data-count="3">0</b><span>IBM awards</span></div>
+        <div class="stat reveal"><b data-count="17">0</b><span>Certifications</span></div>
         <div class="stat reveal"><b data-count="6">0</b><span>National-scale deployments</span></div>
       </div>
     </div>
@@ -452,12 +497,23 @@ footer{padding:40px 0 50px;text-align:center;color:var(--dim);font-size:13px;fon
   </div>
 </section>
 
+<!-- ================= PLATFORMS ================= -->
+<section id="platforms">
+  <div class="wrap">
+    <span class="eyebrow reveal">03 / Platform Depth</span>
+    <h2 class="sec-title reveal">Eleven years <span class="grad">below the application layer</span></h2>
+    <p class="sec-sub reveal">Linux, AIX, IBM Z and the platforms that run on them. Pick one to see what I design, build and fix, and the work that proves it.</p>
+    <div class="plat-bar reveal" id="platbar" role="tablist" aria-label="Platforms"></div>
+    <div class="panel plat reveal" id="platdetail" role="tabpanel"></div>
+  </div>
+</section>
+
 <!-- ================= BIGFIX LAB ================= -->
 <section id="bigfix">
   <div class="wrap">
     <div class="bf-head">
       <div>
-        <span class="eyebrow reveal">03 / BigFix Lab</span>
+        <span class="eyebrow reveal">04 / BigFix Lab</span>
         <h2 class="sec-title reveal">The complete <span class="grad">HCL BigFix</span> portfolio</h2>
         <p class="sec-sub reveal">Interactive reference architecture. Hover or tap any component to see what it does, then pick a product to see what I architect, implement and troubleshoot.</p>
       </div>
@@ -517,7 +573,7 @@ footer{padding:40px 0 50px;text-align:center;color:var(--dim);font-size:13px;fon
 <!-- ================= EXPERIENCE ================= -->
 <section id="experience">
   <div class="wrap">
-    <span class="eyebrow reveal">04 / Experience</span>
+    <span class="eyebrow reveal">05 / Experience</span>
     <h2 class="sec-title reveal">A decade-plus <span class="grad">inside IBM</span></h2>
     <p class="sec-sub reveal">From AIX administrator to technical account manager for national-scale clients. Click a role to expand it.</p>
     <div class="timeline" id="timeline"></div>
@@ -536,7 +592,7 @@ footer{padding:40px 0 50px;text-align:center;color:var(--dim);font-size:13px;fon
 <!-- ================= PROJECTS ================= -->
 <section id="projects">
   <div class="wrap">
-    <span class="eyebrow reveal">05 / Projects</span>
+    <span class="eyebrow reveal">06 / Projects</span>
     <h2 class="sec-title reveal">Selected <span class="grad">deployments</span></h2>
     <p class="sec-sub reveal">Recent delivery for government, finance, logistics and retail clients.</p>
     <div class="proj-grid">
@@ -553,25 +609,20 @@ footer{padding:40px 0 50px;text-align:center;color:var(--dim);font-size:13px;fon
 <!-- ================= CREDENTIALS ================= -->
 <section id="credentials">
   <div class="wrap">
-    <span class="eyebrow reveal">06 / Credentials</span>
+    <span class="eyebrow reveal">07 / Credentials</span>
     <h2 class="sec-title reveal">Recognized &amp; <span class="grad">certified</span></h2>
-    <div class="cred-grid">
+    <div class="cert-head reveal">
+      <div class="cert-count"><b id="certn">17</b>certifications &amp; credentials</div>
+      <div class="filters" id="certfilters"></div>
+    </div>
+    <div class="certs" id="certs"></div>
+    <div class="cred-grid two">
       <div class="panel cred reveal">
         <h3><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 8 5-3 5 3-1.5-8"/></svg>IBM Awards</h3>
         <ul>
           <li><b>Manager's Choice Award</b>Aug 2018 · IBM Z mainframe implementation and support</li>
           <li><b>Manager Empowerment Award</b>Sep 2022 · RHEL on IBM LinuxONE implementation</li>
           <li><b>Manager's Appreciation Award</b>Sep 2022 · Dedication to clients and IBM teams</li>
-        </ul>
-      </div>
-      <div class="panel cred reveal">
-        <h3><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M9 12l2 2 4-4"/><path d="M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.7 8-6 8-11V5z"/></svg>Certifications</h3>
-        <ul>
-          <li><b>IBM Certified System Administrator: AIX</b>IBM</li>
-          <li><b>Red Hat Certified System Administrator</b>RHCSA · 2019</li>
-          <li><b>Google Cloud Infrastructure</b>Fundamentals, Foundation &amp; Core Services</li>
-          <li><b>IBM Blockchain Foundation Developer</b>IBM · BC0201EN</li>
-          <li><b>IMS Fundamentals</b>IBM</li>
         </ul>
       </div>
       <div class="panel cred reveal">
@@ -590,7 +641,7 @@ footer{padding:40px 0 50px;text-align:center;color:var(--dim);font-size:13px;fon
 <section id="contact">
   <div class="wrap">
     <div class="panel contact reveal">
-      <span class="eyebrow">07 / Contact</span>
+      <span class="eyebrow">08 / Contact</span>
       <h2 style="margin-top:16px">Let's build something <span class="grad">resilient</span>.</h2>
       <p>Open to architecture, BigFix and enterprise infrastructure roles and engagements across Saudi Arabia and the region.</p>
       <div class="cta">
@@ -725,6 +776,97 @@ function showProd(i){ const p=products[i]; $$('.tab').forEach((t,j)=>t.classList
   pd.innerHTML=`<div class="fade-swap"><span class="eyebrow" style="font-size:11px">Product ${String(i+1).padStart(2,'0')} / ${String(products.length).padStart(2,'0')}</span><h4 style="margin-top:10px">${p.t}</h4><p class="what">${p.w}</p><div class="caps">${col('Architect',p.a,0)}${col('Implement',p.i,1)}${col('Troubleshoot',p.x,2)}</div></div>`; }
 products.forEach((p,i)=>{ const b=document.createElement('button'); b.className='tab'; b.innerHTML=`<i></i>${p.n}`; b.onclick=()=>showProd(i); tabs.appendChild(b); });
 showProd(0);
+
+
+/* ---------- platform depth ---------- */
+const platforms=[
+ {k:'Linux',n:'Enterprise Linux',since:'SINCE 2017',
+  d:'RHEL, SUSE and Ubuntu on x86, POWER and IBM Z. From standard builds and lifecycle management to kernel crash analysis on production systems.',
+  st:['RHEL 7/8','SLES 12/15','SLES for SAP','Ubuntu','Satellite','SUSE Manager','kdump','KVM'],
+  a:['Standard OS builds and hardening baselines','Patch and lifecycle strategy with Satellite and SUSE Manager','Multi-architecture estates: x86, POWER, IBM Z','HA and DR layouts for critical workloads'],
+  i:['RHEL 8 on LinuxONE LPARs and z/VM guests','SLES for SAP landscapes at 60+ VM scale','Channel cloning and content promotion','Performance tuning for databases and SAP'],
+  x:['vmcore / kdump root-cause analysis','Kernel and CPU-feature issues (Intel HLE)','Boot, storage path and network faults','Escalations with Red Hat, SUSE, Canonical, NVIDIA'],
+  p:['Root-caused production failures from vmcore dumps as Linux Team Lead','Published IBM Support fixes for RHEL and SUSE Manager','RHCSA certified (2019)']},
+ {k:'AIX',n:'AIX & IBM POWER',since:'SINCE 2015',
+  d:'Where my IBM career started: AIX administration through full PowerVM infrastructure design, virtualization and clustered storage.',
+  st:['AIX 7','PowerVM','VIOS','NIM','HMC / SDMC','AME / AMS','SPP','GPFS'],
+  a:['LPAR and shared processor pool design','Dual-VIOS redundancy for storage and network','NIM-based build and recovery strategy','Compute, storage and virtualization layers end to end'],
+  i:['AIX installation, upgrades and patching','VIO client partitions, devices and networking','GPFS (Spectrum Scale) clusters across AIX, Linux, Windows','Spectrum Protect backup and restore'],
+  x:['HMC update and firmware issues','VIOS mapping and multipath problems','AIX performance and memory tuning','Backup, restore and DR recovery'],
+  p:['IBM Certified System Administrator: AIX (2016)','Published IBM Support article on an HMC V7R7.9.0 update issue','Trained internal teams on AIX, GPFS and HMC']},
+ {k:'IBM Z',n:'IBM Z & LinuxONE',since:'SINCE 2018',
+  d:'Mainframe-class Linux: z/VM and LPAR design, production and DR sites, and bug fixing inside z/VM and z/Linux.',
+  st:['z/VM','z/Linux','LPAR','DPM','z/HMC','z/OS','GDPS','Parallel Sysplex'],
+  a:['Production and DR site architecture','LPAR vs z/VM guest topology and DPM design','Mainframe modernization to Linux','Integration with z/OS, DB2 and WebSphere'],
+  i:['RHEL 8 on LinuxONE for banks and government','Multi-site and dual-site builds','OpenShift on IBM Z and LinuxONE','Remote sandbox and production delivery'],
+  x:['Bug detection and fixes in z/VM and z/Linux','Lab replication of customer environments','vmcore analysis on s390x','Contributed to IBM Z codebase reviews'],
+  p:['Manager\'s Choice Award for IBM Z implementation (2018)','Manager Empowerment Award for RHEL on LinuxONE (2022)','Four LinuxONE builds for government, banking and postal clients']},
+ {k:'OpenShift',n:'Red Hat OpenShift',since:'SINCE 2022',
+  d:'Container platforms on LinuxONE and x86, wired into the enterprise middleware and databases that were already there.',
+  st:['OCP','RHEL CoreOS','WebSphere','DB2','Oracle 19c','IBM CM'],
+  a:['OpenShift cluster topology on IBM Z / LinuxONE','Multi-site and dual-site designs','Integration with existing middleware and databases','Secure designs for government entities'],
+  i:['OpenShift installs on LinuxONE','WebSphere, DB2, Oracle 19c and IBM CM integration','Cloud-native enablement for app teams','DevOps collaboration on containerized services'],
+  x:['Node and cluster bring-up issues','Platform-to-database connectivity','Resource and performance tuning','Cross-team escalations'],
+  p:['RHEL + OpenShift for Egypt National Post (2023)','Two secure government builds on LinuxONE (2022, 2023)']},
+ {k:'SAP',n:'SAP HANA & S/4HANA',since:'SINCE 2017',
+  d:'Mission-critical SAP on POWER and x86, and SLES for SAP landscapes on IBM Cloud.',
+  st:['SAP HANA','S/4HANA','SLES for SAP','POWER','x86','VMware ESXi','Veeam'],
+  a:['HANA infrastructure on POWER and x86','VM landscape design on ESXi','Backup design with Veeam','OS sizing for SAP workloads'],
+  i:['48+ VM SAP landscape for Abou Ghaly Motors','65+ VM SLES for SAP for EgyptAir Duty Free','HANA and S/4HANA OS deployment','OS tuning for HANA'],
+  x:['HANA OS prerequisite issues','Performance on Red Hat and SUSE','Backup and restore validation'],
+  p:['Two IBM Cloud SAP landscapes, 110+ VMs combined']},
+ {k:'Storage',n:'Storage & Resilience',since:'SINCE 2015',
+  d:'Clustered file systems, backup and DR, so the platforms above survive a bad day.',
+  st:['Spectrum Scale','Spectrum Protect','FlashSystem','NetApp ONTAP','NFS','Replication'],
+  a:['Disaster recovery and business continuity design','Clustered file system layout','Replication strategy across sites','Backup policy and retention'],
+  i:['GPFS / Spectrum Scale across AIX, Linux, Windows','Spectrum Protect deployments','NFS services','DR runbooks'],
+  x:['File system and cluster recovery','Storage path and replication issues','Restore testing'],
+  p:['IBM FlashSystem Technical Essentials (2023)','NetApp ONTAP Cluster Fundamentals (2024)','GDPS Fundamentals (2023)']}
+];
+const pbar=$('#platbar'), pdet=$('#platdetail');
+function showPlat(i){ const p=platforms[i];
+  $$('.pbtn').forEach((b,j)=>{ b.classList.toggle('on',i===j); b.setAttribute('aria-selected',i===j); });
+  const col=(h,arr,k)=>`<div class="cap"><h5>${capIcon[k]}${h}</h5><ul>${arr.map(x=>`<li>${x}</li>`).join('')}</ul></div>`;
+  pdet.innerHTML=`<div class="plat-side fade-swap"><span class="since">${p.since}</span><h3>${p.n}</h3><p>${p.d}</p><div class="stack">${p.st.map(x=>`<span>${x}</span>`).join('')}</div><div class="proof"><h5>Proof</h5><ul>${p.p.map(x=>`<li>${x}</li>`).join('')}</ul></div></div><div class="caps fade-swap">${col('Architect',p.a,0)}${col('Implement',p.i,1)}${col('Troubleshoot',p.x,2)}</div>`; }
+platforms.forEach((p,i)=>{ const b=document.createElement('button'); b.className='pbtn'; b.type='button'; b.setAttribute('role','tab');
+  b.innerHTML=`${p.k}<small>${p.since.replace('SINCE ','')}</small>`; b.onclick=()=>showPlat(i); pbar.appendChild(b); });
+showPlat(0);
+
+/* ---------- certifications ---------- */
+const certs=[
+ ['Bright Cluster Manager Installation Training','NVIDIA','Dec 2024','','nv'],
+ ['DGX AI Compute Systems Installation Curriculum (2024)','NVIDIA','Dec 2024','','nv'],
+ ['DGX AI Compute Systems Technical Curriculum (2024)','NVIDIA','Dec 2024','','nv'],
+ ['ONTAP Cluster Fundamentals','NetApp','Dec 2024','','na'],
+ ['IBM FlashSystem Technical Essentials','IBM','Nov 2023','','ibm'],
+ ['Introduction to Dark Web, Anonymity, and Cryptocurrency','EC-Council','Aug 2023','Credential ID 244644','ec'],
+ ['Mainframe Specialist: Parallel Sysplex Foundations 2.4','IBM · Interskill','May 2023','','ibm'],
+ ['GDPS Fundamentals','IBM','May 2023','','ibm'],
+ ['Introduction to IBM z/OS','IBM','Mar 2023','','ibm'],
+ ['IMS Fundamentals','IBM','May 2022','','ibm'],
+ ['Essential Google Cloud Infrastructure: Core Services','Google Cloud · Coursera','Oct 2021','Credential ID TE67WVE9BEGW','gc'],
+ ['Essential Google Cloud Infrastructure: Foundation','Google Cloud · Coursera','Oct 2021','Credential ID LC9DBFDDKT8V','gc'],
+ ['Google Cloud Fundamentals: Core Infrastructure','Google Cloud · Coursera','Oct 2021','Credential ID 5L8RSP7JCCX4','gc'],
+ ['Red Hat Certified System Administrator (RHCSA)','Red Hat','Jun 2019','Credential ID 190-146-944','rh','Expired 2022'],
+ ['IBM Blockchain Foundation Developer','IBM','Oct 2018','Credential ID BC0201EN','ibm'],
+ ['Blockchain Foundations','IBM · Interskill','Oct 2018','','ibm'],
+ ['IBM Certified System Administrator: AIX V1','IBM','Oct 2016','','ibm']
+];
+const issuers={ibm:['IBM','#4f8cff'],nv:['NVIDIA','#76b900'],rh:['Red Hat','#ee3d3d'],gc:['Google Cloud','#4fc3f7'],na:['NetApp','#3b8cff'],ec:['EC-Council','#ff6b6b']};
+const badge={ibm:'IBM',nv:'NV',rh:'RH',gc:'GCP',na:'NTAP',ec:'EC'};
+const cg=$('#certs');
+certs.forEach(([t,org,date,id,k,exp])=>{ const el=document.createElement('div'); el.className='panel cert'; el.dataset.k=k; const c=issuers[k][1];
+  el.innerHTML=`<div class="logo-b" style="color:${c};background:${c}14;border-color:${c}40">${badge[k]}</div><div><h4>${t}</h4><div class="meta">${org} · ${date}${exp?`<span class="exp">${exp}</span>`:''}</div>${id?`<div class="cid">${id}</div>`:''}</div>`;
+  cg.appendChild(el); });
+const vl=document.createElement('a'); vl.className='panel cert verify'; vl.href='https://www.linkedin.com/in/asemsaad/details/certifications/'; vl.target='_blank'; vl.rel='noopener';
+vl.innerHTML=`<div class="logo-b" style="color:var(--cyan);background:rgba(0,240,255,.08);border-color:rgba(0,240,255,.3)">in</div><div><h4>Verify every credential</h4><div class="meta">Full list with credential links on LinkedIn ↗</div></div>`;
+cg.appendChild(vl);
+const fl=$('#certfilters'); const keys=['all','ibm','nv','rh','gc','na','ec'];
+keys.forEach(k=>{ const n=k==='all'?certs.length:certs.filter(c=>c[4]===k).length; const b=document.createElement('button'); b.type='button'; b.className='fbtn'+(k==='all'?' on':'');
+  b.textContent=(k==='all'?'All':issuers[k][0])+' · '+n;
+  b.onclick=()=>{ $$('.fbtn').forEach(x=>x.classList.toggle('on',x===b)); let shown=0; $$('.cert:not(.verify)').forEach(c=>{ const on=k==='all'||c.dataset.k===k; c.hidden=!on; if(on)shown++; }); $('#certn').textContent=shown; };
+  fl.appendChild(b); });
+$('#certn').textContent=certs.length;
 
 /* ---------- timeline ---------- */
 const jobs=[
